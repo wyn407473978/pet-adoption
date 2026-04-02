@@ -1,0 +1,21 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; background: #FFFBF7; color: #1F2937; font-size: 14px; line-height: 1.5; }
+a { text-decoration: none; color: inherit; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.ant-btn-primary { background-color: #FF6B35 !important; border-color: #FF6B35 !important; }
+.ant-btn-primary:hover { background-color: #E55A2B !important; border-color: #E55A2B !important; box-shadow: 0 4px 12px rgba(255,107,53,0.3) !important; }
+.ant-btn-background-ghost.ant-btn-primary { color: #FF6B35 !important; background: transparent !important; }
+.ant-btn-default:hover { color: #FF6B35 !important; border-color: #FF6B35 !important; }
+.ant-input:focus, .ant-input-focused { border-color: #FF6B35 !important; box-shadow: 0 0 0 3px rgba(255,107,53,0.1) !important; }
+.ant-select-focused .ant-select-selector { border-color: #FF6B35 !important; box-shadow: 0 0 0 3px rgba(255,107,53,0.1) !important; }
+.ant-card-hoverable:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.1) !important; transform: translateY(-4px); transition: all 0.3s ease; }
+.ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn { color: #FF6B35 !important; }
+.ant-tabs-ink-bar { background: #FF6B35 !important; }
+.ant-pagination-item-active { background: #FF6B35 !important; border-color: #FF6B35 !important; }
+.ant-pagination-item-active a { color: #fff !important; }
+.ant-steps-item-process .ant-steps-item-icon { background: #FF6B35 !important; border-color: #FF6B35 !important; }
+.ant-steps-item-finish .ant-steps-item-icon { border-color: #FF6B35 !important; }
+.ant-steps-item-finish .ant-steps-item-icon .ant-steps-icon { color: #FF6B35 !important; }
+.ant-steps-item-finish > .ant-steps-item-container > .ant-steps-item-tail::after { border-color: #FF6B35 !important; }
+.page-container { max-width: 1200px; margin: 0 auto; padding: 24px 16px; }
+@media (max-width: 768px) { .page-container { padding: 16px 12px; } }
